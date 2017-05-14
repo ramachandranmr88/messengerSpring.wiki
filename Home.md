@@ -7,7 +7,7 @@ This is the code base of the web application created for Spring Based RESTful Se
 
 ----
 
-## Features
+### Features
 
 * Based on Spring Framework
 * Log4j used for logging
