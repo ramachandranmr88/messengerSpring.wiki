@@ -5,7 +5,7 @@ This is the code base of the web application created for Spring Based RESTful Se
 ----
 ### Features
 * Based on Spring 4.X.X Framework
-* Used Jackson dependencies for converting Java Object to JSON
+* Used Jackson for converting Java Object to JSON
 * Log4j used for logging
 
 
